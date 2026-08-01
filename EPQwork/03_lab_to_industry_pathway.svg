@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="860" viewBox="0 0 1700 860">
+<title>Graphene from lab research to computing adoption</title>
+<style>
+.title { font: 700 34px Arial, Helvetica, sans-serif; fill: #111827; }
+.subtitle { font: 500 16px Arial, Helvetica, sans-serif; fill: #374151; }
+.section { font: 700 22px Arial, Helvetica, sans-serif; fill: #111827; }
+.label { font: 700 18px Arial, Helvetica, sans-serif; fill: #111827; }
+.text { font: 400 16px Arial, Helvetica, sans-serif; fill: #111827; }
+.small { font: 400 14px Arial, Helvetica, sans-serif; fill: #374151; }
+.caption { font: 600 15px Arial, Helvetica, sans-serif; fill: #374151; }
+</style>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+<path d="M 0 0 L 10 5 L 0 10 z" fill="#1F2937"/></marker>
+</defs>
+<rect width="1700" height="860" fill="#FFFFFF"/>
+<text x="70" y="80" class="title">Graphene from lab research to computing adoption</text>
+<text x="70" y="115" class="subtitle">A simplified pathway showing how graphene moves from early research to possible future use in semiconductor systems.</text>
+<rect x="70" y="220" width="280" height="220" rx="26" ry="26" fill="#DBEAFE" stroke="#1F2937" stroke-width="2"/>
+<text x="94" y="260" class="label" text-anchor="start">
+<tspan x="94" dy="0">1. Academic research</tspan>
+</text>
+<text x="94" y="316" class="text" text-anchor="start">
+<tspan x="94" dy="0">Material discovery,</tspan>
+<tspan x="94" dy="22">physical properties,</tspan>
+<tspan x="94" dy="22">device concepts</tspan>
+</text>
+<rect x="94" y="390" width="232" height="32" rx="16" ry="16" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.5"/>
+<text x="210.0" y="411" class="small" text-anchor="middle">Example: IBM Research</text>
+<path d="M 358 330 L 387 330" stroke="#1F2937" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<rect x="395" y="220" width="280" height="220" rx="26" ry="26" fill="#EDE9FE" stroke="#1F2937" stroke-width="2"/>
+<text x="419" y="260" class="label" text-anchor="start">
+<tspan x="419" dy="0">2. Prototype devices</tspan>
+</text>
+<text x="419" y="316" class="text" text-anchor="start">
+<tspan x="419" dy="0">Photodetectors,</tspan>
+<tspan x="419" dy="22">RF devices,</tspan>
+<tspan x="419" dy="22">interconnect ideas</tspan>
+</text>
+<rect x="419" y="390" width="232" height="32" rx="16" ry="16" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.5"/>
+<text x="535.0" y="411" class="small" text-anchor="middle">Example: Samsung SAIT</text>
+<path d="M 683 330 L 712 330" stroke="#1F2937" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<rect x="720" y="220" width="280" height="220" rx="26" ry="26" fill="#D1FAE5" stroke="#1F2937" stroke-width="2"/>
+<text x="744" y="260" class="label" text-anchor="start">
+<tspan x="744" dy="0">3. Wafer-scale pilot</tspan>
+<tspan x="744" dy="22">line</tspan>
+</text>
+<text x="744" y="316" class="text" text-anchor="start">
+<tspan x="744" dy="0">CMOS-compatible test runs,</tspan>
+<tspan x="744" dy="22">integration learning,</tspan>
+<tspan x="744" dy="22">process validation</tspan>
+</text>
+<rect x="744" y="390" width="232" height="32" rx="16" ry="16" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.5"/>
+<text x="860.0" y="411" class="small" text-anchor="middle">Example: Graphene Flagship</text>
+<path d="M 1008 330 L 1037 330" stroke="#1F2937" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<rect x="1045" y="220" width="280" height="220" rx="26" ry="26" fill="#FEF3C7" stroke="#1F2937" stroke-width="2"/>
+<text x="1069" y="260" class="label" text-anchor="start">
+<tspan x="1069" dy="0">4. Specialised</tspan>
+<tspan x="1069" dy="22">products</tspan>
+</text>
+<text x="1069" y="316" class="text" text-anchor="start">
+<tspan x="1069" dy="0">Sensors, foundry devices,</tspan>
+<tspan x="1069" dy="22">niche commercial electronics</tspan>
+</text>
+<rect x="1069" y="390" width="232" height="32" rx="16" ry="16" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.5"/>
+<text x="1185.0" y="411" class="small" text-anchor="middle">Example: Paragraf / Graphenea</text>
+<path d="M 1333 330 L 1362 330" stroke="#1F2937" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<rect x="1370" y="220" width="280" height="220" rx="26" ry="26" fill="#FEE2E2" stroke="#1F2937" stroke-width="2"/>
+<text x="1394" y="260" class="label" text-anchor="start">
+<tspan x="1394" dy="0">5. Future compute</tspan>
+<tspan x="1394" dy="22">integration</tspan>
+</text>
+<text x="1394" y="316" class="text" text-anchor="start">
+<tspan x="1394" dy="0">Potential support roles in</tspan>
+<tspan x="1394" dy="22">photonics, thermal layers</tspan>
+<tspan x="1394" dy="22">and chip communication</tspan>
+</text>
+<rect x="1394" y="390" width="232" height="32" rx="16" ry="16" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.5"/>
+<text x="1510.0" y="411" class="small" text-anchor="middle">Example: Black Semiconductor</text>
+<rect x="120" y="620" width="1460" height="120" rx="24" ry="24" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.5"/>
+<text x="850" y="664" class="section" text-anchor="middle">Why this matters for the EPQ</text>
+<text x="850" y="704" class="text" text-anchor="middle">
+<tspan x="850" dy="0">The strongest evidence currently sits in the middle of the pathway:</tspan>
+<tspan x="850" dy="24">pilot-line industrialisation and specialised products.</tspan>
+<tspan x="850" dy="24">That supports a cautious judgement: graphene is moving forward, but mainly in support roles rather than as a full silicon replacement.</tspan>
+</text>
+</svg>

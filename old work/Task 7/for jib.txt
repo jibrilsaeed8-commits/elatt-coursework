@@ -1,0 +1,1 @@
+check out the code ppt and you need to make a small program for each one of them in a separate file

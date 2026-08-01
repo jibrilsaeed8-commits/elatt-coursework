@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Offline Notes</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">⬣</span>
+      <span class="brandText">Offline Notes</span>
+    </div>
+    <span class="status" id="netStatus">Checking connection…</span>
+  </header>
+
+  <main class="page">
+    <section class="card">
+      <h1 class="title">Save notes locally</h1>
+      <p class="subtitle">
+        This page saves and loads notes using local storage. It also works offline after the first load.
+      </p>
+
+      <label class="field">
+        <span class="labelText">Your note</span>
+        <textarea class="input" id="note" rows="6" placeholder="Type something…"></textarea>
+      </label>
+
+      <div class="actions">
+        <button class="btn primary" id="saveBtn" type="button">Save</button>
+        <button class="btn ghost" id="loadBtn" type="button">Load</button>
+        <button class="btn ghost" id="clearBtn" type="button">Clear</button>
+      </div>
+
+      <div class="infoBox" id="message" role="status" aria-live="polite">
+        Ready.
+      </div>
+
+      <p class="hint">
+        Tip: Save a note, refresh the page, and the note should still be there.
+        Then switch your internet off and refresh again.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2 class="smallTitle">Offline support check</h2>
+      <ul class="list">
+        <li>Open DevTools → Application → Service Workers</li>
+        <li>Tick “Offline” to simulate no internet</li>
+        <li>Refresh the page and confirm it still loads</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footerText">LocalStorage + Service Worker caching</p>
+  </footer>
+</body>
+</html>

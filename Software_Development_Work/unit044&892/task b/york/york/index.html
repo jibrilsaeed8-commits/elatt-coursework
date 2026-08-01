@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>york - Home</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+
+<nav class="navbar fade">
+<div class="logo">MCR</div>
+<div class="nav-links">
+<a href="index.html">Home</a>
+<a href="attractions.html">Attractions</a>
+<a href="events.html">Events</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+<button onclick="toggleTheme() "style="background:none; border:0">🎱</button> 
+</div>
+</nav>
+
+<section class="hero">
+<div class="hero-overlay">
+<h1>Welcome to york</h1>
+<p>Explore culture, history and experiences</p>
+<button onclick="showMessage()">Explore</button>
+<p id="msg"></p>
+</div>
+</section>
+
+<section class="container fade">
+<h2>Highlights</h2>
+<div class="grid">
+<div class="card"><img src="img1.jpg"><h3>Culture</h3><p>York has a rich and welcoming culture shaped by centuries of history and local traditions. The city celebrates its heritage through museums, festivals, street performances, and historic pubs that bring the past to life. With strong local pride, friendly communities, and a lively arts and food scene, York offers visitors an authentic and memorable cultural experience.</p></div>
+<div class="card"><img src="img2.jpg"><h3>Nightlife</h3><p>York's vibrant nightlife scene offers a range of options for those looking to enjoy the city after dark. From traditional pubs to modern clubs, there's something for everyone. The city's historic architecture provides a unique backdrop for evening entertainment, making it a great place to experience the local culture and meet new people.</p></div>
+<div class="card"><img src="img3.jpg"><h3>Football</h3><p>York is home to several football clubs that have passionate fan bases. The city's football culture is deeply rooted in its history and community spirit. Whether you're a long-time supporter or new to the sport, you'll find plenty of opportunities to engage with the local football community and enjoy matches at the city's iconic stadiums.</p></div>
+</div>
+</section>
+
+<footer class="footer"><p>© 2026 york Guide</p></footer>
+
+<div id="modal" class="modal" onclick="closeModal()">
+<img id="modalImg">
+</div>
+
+</body>
+</html>

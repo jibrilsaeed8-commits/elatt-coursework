@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adaptive Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">▦</span>
+      <div class="brandText">
+        <span class="name">Adaptive Dashboard</span>
+        <span class="tag" id="deviceTag">Detecting device…</span>
+      </div>
+    </div>
+
+    <button class="btn ghost" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">
+      Menu
+    </button>
+
+    <nav class="nav" id="nav">
+      <a href="#overview">Overview</a>
+      <a href="#widgets">Widgets</a>
+      <a href="#tips">Tips</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="hero" id="overview">
+      <h1 class="title">A page that adapts to desktop, tablet, and mobile</h1>
+      <p class="subtitle">
+        Resize the browser window or use DevTools device mode to see layout changes.
+      </p>
+
+      <div class="infoRow">
+        <div class="pill" id="screenPill">Screen: —</div>
+        <div class="pill" id="pointerPill">Pointer: —</div>
+        <div class="pill" id="orientationPill">Orientation: —</div>
+      </div>
+    </section>
+
+    <section class="section" id="widgets">
+      <h2 class="sectionTitle">Widgets</h2>
+
+      <div class="grid">
+        <article class="card">
+          <h3 class="cardTitle">Layout</h3>
+          <p class="cardText">
+            Cards reflow using CSS Grid and media queries.
+          </p>
+          <div class="mini">
+            <span class="chip">Desktop: 3 columns</span>
+            <span class="chip">Tablet: 2 columns</span>
+            <span class="chip">Mobile: 1 column</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3 class="cardTitle">Navigation</h3>
+          <p class="cardText">
+            On smaller screens the nav becomes a menu button.
+          </p>
+          <div class="mini">
+            <span class="chip">Touch friendly</span>
+            <span class="chip">Large tap targets</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3 class="cardTitle">Typography</h3>
+          <p class="cardText">
+            Font sizes adjust for readability on different screen sizes.
+          </p>
+          <div class="mini">
+            <span class="chip">Readable line length</span>
+            <span class="chip">Consistent spacing</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3 class="cardTitle">Device Info</h3>
+          <p class="cardText">
+            The page shows screen size, pointer type, and orientation.
+          </p>
+          <div class="mini">
+            <span class="chip">No personal data</span>
+            <span class="chip">Just capabilities</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3 class="cardTitle">Accessibility</h3>
+          <p class="cardText">
+            Buttons and controls are easy to use with keyboard and touch.
+          </p>
+          <div class="mini">
+            <span class="chip">Focus styles</span>
+            <span class="chip">High contrast</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3 class="cardTitle">Performance</h3>
+          <p class="cardText">
+            The UI adapts mainly using CSS for fast rendering.
+          </p>
+          <div class="mini">
+            <span class="chip">CSS-first</span>
+            <span class="chip">Light JS</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="tips">
+      <h2 class="sectionTitle">Evidence Tips</h2>
+      <div class="twoCol">
+        <div class="panel">
+          <h3 class="panelTitle">Screenshots to take</h3>
+          <ul class="list">
+            <li>Desktop view (wide screen)</li>
+            <li>Tablet view (medium screen)</li>
+            <li>Mobile view (small screen)</li>
+            <li>DevTools device mode</li>
+            <li>CSS media queries in style.css</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3 class="panelTitle">How to test quickly</h3>
+          <ul class="list">
+            <li>Open DevTools</li>
+            <li>Turn on Device Toolbar</li>
+            <li>Choose a phone preset</li>
+            <li>Rotate device (portrait/landscape)</li>
+            <li>Check menu behaviour</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footerText">Adaptive UI demo • CSS media queries • Device capabilities</p>
+  </footer>
+</body>
+</html>

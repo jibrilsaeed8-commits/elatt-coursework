@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery — Visit Tokyo</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="favicon.svg" />
+</head>
+<body>
+
+<header id="site-header">
+  <div class="container">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">東</div>
+        <div class="logo-text">
+          <div class="en">Visit <span>Tokyo</span></div>
+          <div class="jp-label">東京観光ガイド</div>
+        </div>
+      </a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="attractions.html">Attractions</a>
+        <a href="events.html">Events</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="btn btn-primary nav-cta">📍 Plan Trip</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobile-nav">
+      <a href="index.html">Home <span class="jp-nav">ホーム</span></a>
+      <a href="attractions.html">Attractions <span class="jp-nav">観光</span></a>
+      <a href="events.html">Events <span class="jp-nav">イベント</span></a>
+      <a href="gallery.html" class="active">Gallery <span class="jp-nav">ギャラリー</span></a>
+      <a href="contact.html">Contact <span class="jp-nav">お問い合わせ</span></a>
+    </div>
+  </div>
+</header>
+
+<!-- Decorative hero (no photo duplication) -->
+<div style="background:var(--charcoal); height:280px; position:relative; overflow:hidden; display:flex; align-items:flex-end;">
+  <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:48px 48px;"></div>
+  <div style="position:absolute;top:40px;right:80px;width:300px;height:300px;background:radial-gradient(circle,rgba(208,24,46,.18),transparent 70%);border-radius:50%;"></div>
+  <div style="position:absolute;bottom:20px;left:120px;width:200px;height:200px;background:radial-gradient(circle,rgba(0,112,243,.14),transparent 70%);border-radius:50%;"></div>
+  <div class="container" style="position:relative; padding-bottom:40px;">
+    <div class="eyebrow white">Gallery · ギャラリー</div>
+    <h1 style="font-family:'DM Serif Display',serif;font-size:clamp(1.8rem,4vw,2.8rem);color:#fff;">Photo Gallery</h1>
+    <p style="font-family:'Noto Sans JP',sans-serif;font-size:13px;color:rgba(255,255,255,.5);margin-top:6px;">東京の写真ギャラリー — 18枚</p>
+  </div>
+</div>
+
+<section class="gallery">
+  <div class="container">
+    <div class="gallery-filters fade-in">
+      <button class="filter-btn active" data-tag="All">All (18)</button>
+      <button class="filter-btn" data-tag="Landmarks">Landmarks</button>
+      <button class="filter-btn" data-tag="Historical">Historical</button>
+      <button class="filter-btn" data-tag="Gardens">Gardens</button>
+      <button class="filter-btn" data-tag="City Life">City Life</button>
+      <button class="filter-btn" data-tag="Food & Markets">Food & Markets</button>
+      <button class="filter-btn" data-tag="Transit">Transit</button>
+    </div>
+    <div class="gallery-grid" id="gallery-grid">
+      <div class="gallery-item fade-in" data-tag="Landmarks" data-title="Mt. Fuji & Tokyo Skyline" data-src="images/mt-fuji-skyline.jpg">
+        <img src="images/mt-fuji-skyline.jpg" alt="Mt. Fuji & Tokyo Skyline" loading="lazy" />
+        <div class="gallery-overlay"><span>Mt. Fuji & Tokyo Skyline</span></div>
+      </div>
+      <div class="gallery-item fade-in" data-tag="Landmarks" data-title="Tokyo Tower" data-src="images/tokyo-tower.jpg">
+        <img src="images/tokyo-tower.jpg" alt="Tokyo Tower" loading="lazy" />
+        <div class="gallery-overlay"><span>Tokyo Tower</span></div>
+      </div>
+      <div class="gallery-item fade-in" data-tag="Historical" data-title="Sensō-ji Temple" data-src="images/sensoji-temple.jpg">
+        <img src="images/sensoji-temple.jpg" alt="Sensoji Temple" loading="lazy" />
+        <div class="gallery-overlay"><span>Sensō-ji Temple</span></div>
+      </div>
+      <div class="gallery-item fade-in" data-tag="Historical" data-title="Meiji Jingū" data-src="images/meiji-jingu-shrine.jpg">
+        <img src="images/meiji-jingu-shrine.jpg" alt="Meiji Shrine" loading="lazy" />
+        <div class="gallery-overlay"><span>Meiji Jingū</span></div>
+      </div>
+      <div class="gallery-item fade-in" data-tag="Historical" data-title="Nakamise Street" data-src="images/nakamise-shopping-street.jpg">
+        <img src="images/nakamise-shopping-street.jpg" alt="Nakamise Street" loading="lazy" />
+        <div class="gallery-overlay"><span>Nakamise Street</span></div>
+      </div>
+      <div class="gallery-item fade-in" data-tag="Gardens" data-title="Shinjuku Gyoen Sakura" data-src="images/shinjuku-gyoen-sakura.jpg">
+        <img src="images/shinjuku-gyoen-sakura.jpg" alt="Shinjuku Gyoen" loading="lazy" />
+        <div class="gallery-overlay"><span>Shinjuku Gyoen Sakura</span></div>
+      </div>
+      <div class="gallery-item fade-in" data-tag="Gardens" data-title="Ueno Park in Bloom" data-src="images/ueno-park-sakura.jpg">
+        <img src="images/ueno-park-sakura.jpg" alt="Ueno Park" loading="lazy" />
+        <div class="gallery-overlay"><span>Ueno Park in Bloom</span></div>
+      </div>
+      <div class="gallery-item fade-in" data-tag="City Life" data-title="Shibuya Crossing" data-src="images/shibuya-crossing.jpg">
+        <img src="images/shibuya-crossing.jpg" alt="Shibuya Crossing" loading="lazy" />
+        <div class="gallery-overlay"><span>Shibuya Crossing</span></div>
+      </div>
+      <div class="gallery-item fade-in" data-tag="City Life" data-title="Ginza Wako" data-src="images/ginza-wako.jpg">
+        <img src="images/ginza-wako.jpg" alt="Ginza" loading="lazy" />
+        <div class="gallery-overlay"><span>Ginza Wako</span></div>
+      </div>
+      <div class="gallery-item fade-in" data-tag="City Life" data-title="Akihabara" data-src="images/akihabara-electric-town.jpg">
+        <img src="images/akihabara-electric-town.jpg" alt="Akihabara" loading="lazy" />
+        <div class="gallery-overlay"><span>Akihabara</span></div>
+      </div>
+      <div class="gallery-item fade-in" data-tag="Food & Markets" data-title="Tsukiji Fish Market" data-src="images/tsukiji-fish-market.jpg">
+        <img src="images/tsukiji-fish-market.jpg" alt="Tsukiji" loading="lazy" />
+        <div class="gallery-overlay"><span>Tsukiji Fish Market</span></div>
+      </div>
+      <div class="gallery-item fade-in" data-tag="Food & Markets" data-title="Tsukiji Market Street" data-src="images/tsukiji-market-street.jpg">
+        <img src="images/tsukiji-market-street.jpg" alt="Tsukiji Street" loading="lazy" />
+        <div class="gallery-overlay"><span>Tsukiji Market Street</span></div>
+      </div>
+      <div class="gallery-item fade-in" data-tag="Food & Markets" data-title="Tokyo Izakaya" data-src="images/tokyo-izakaya.jpg">
+        <img src="images/tokyo-izakaya.jpg" alt="Izakaya" loading="lazy" />
+        <div class="gallery-overlay"><span>Tokyo Izakaya</span></div>
+      </div>
+      <div class="gallery-item fade-in" data-tag="Transit" data-title="Tokyo Metro Train" data-src="images/tokyo-metro-train.jpg">
+        <img src="images/tokyo-metro-train.jpg" alt="Tokyo Metro" loading="lazy" />
+        <div class="gallery-overlay"><span>Tokyo Metro Train</span></div>
+      </div>
+      <div class="gallery-item fade-in" data-tag="Transit" data-title="Tokyo Subway" data-src="images/tokyo-subway.jpg">
+        <img src="images/tokyo-subway.jpg" alt="Tokyo Subway" loading="lazy" />
+        <div class="gallery-overlay"><span>Tokyo Subway</span></div>
+      </div>
+      <div class="gallery-item fade-in" data-tag="Transit" data-title="Subway Station" data-src="images/tokyo-subway-station.jpg">
+        <img src="images/tokyo-subway-station.jpg" alt="Subway Station" loading="lazy" />
+        <div class="gallery-overlay"><span>Subway Station</span></div>
+      </div>
+      <div class="gallery-item fade-in" data-tag="Transit" data-title="Nakano Station Sign" data-src="images/tokyo-metro-sign.jpg">
+        <img src="images/tokyo-metro-sign.jpg" alt="Metro Sign" loading="lazy" />
+        <div class="gallery-overlay"><span>Metro Station Sign</span></div>
+      </div>
+      <div class="gallery-item fade-in" data-tag="Transit" data-title="Ticket Machines" data-src="images/tokyo-ticket-machines.jpg">
+        <img src="images/tokyo-ticket-machines.jpg" alt="Ticket Machines" loading="lazy" />
+        <div class="gallery-overlay"><span>Ticket Machines</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div id="lightbox">
+  <button class="lightbox-close" id="lightbox-close">✕</button>
+  <button class="lightbox-prev" id="lightbox-prev">‹</button>
+  <div class="lightbox-img-wrap">
+    <img id="lightbox-img" src="" alt="" />
+  </div>
+  <button class="lightbox-next" id="lightbox-next">›</button>
+  <div class="lightbox-caption" id="lightbox-caption"></div>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-icon" style="width:40px;height:40px;">東</div>
+        <p>Your complete guide to Tokyo — temples, towers, sakura and the streets that define Japan's capital.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="attractions.html#historical">Historical Sites</a>
+        <a href="attractions.html#museums">Museums & Culture</a>
+        <a href="attractions.html#outdoor">Outdoor Spaces</a>
+        <a href="attractions.html#highstreets">High Streets</a>
+      </div>
+      <div class="footer-col">
+        <h4>Discover</h4>
+        <a href="events.html">Upcoming Events</a>
+        <a href="gallery.html">Photo Gallery</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+      <div class="footer-col">
+        <h4>Highlights</h4>
+        <a href="attractions.html#sensoji">Sensō-ji Temple</a>
+        <a href="attractions.html#shibuya">Shibuya Crossing</a>
+        <a href="attractions.html#mt-fuji">Mt. Fuji Views</a>
+        <a href="attractions.html#shinjuku-gyoen">Shinjuku Gyoen</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Visit Tokyo. A tourism guide for travellers.</p>
+      <p style="font-family:'Noto Sans JP',sans-serif;">東京へようこそ</p>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

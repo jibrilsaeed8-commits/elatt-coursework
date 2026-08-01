@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visit Tokyo — Your Guide to Japan's Capital</title>
+  <meta name="description" content="Discover Tokyo: iconic temples, skyline views, sakura gardens, neon districts and unforgettable events." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="favicon.svg" />
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="site-header">
+  <div class="container">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">東</div>
+        <div class="logo-text">
+          <div class="en">Visit <span>Tokyo</span></div>
+          <div class="jp-label">東京観光ガイド</div>
+        </div>
+      </a>
+      <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="attractions.html">Attractions</a>
+        <a href="events.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="btn btn-primary nav-cta">📍 Plan Trip</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobile-nav">
+      <a href="index.html" class="active">Home <span class="jp-nav">ホーム</span></a>
+      <a href="attractions.html">Attractions <span class="jp-nav">観光</span></a>
+      <a href="events.html">Events <span class="jp-nav">イベント</span></a>
+      <a href="gallery.html">Gallery <span class="jp-nav">ギャラリー</span></a>
+      <a href="contact.html">Contact <span class="jp-nav">お問い合わせ</span></a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO SLIDER -->
+<section class="hero">
+  <div class="hero-slide active" id="slide-0">
+    <img src="images/mt-fuji-skyline.jpg" alt="Mt Fuji and Tokyo Skyline" loading="eager" />
+    <div class="hero-overlay"></div>
+  </div>
+  <div class="hero-slide" id="slide-1">
+    <img src="images/sensoji-temple.jpg" alt="Sensoji Temple" loading="lazy" />
+    <div class="hero-overlay"></div>
+  </div>
+  <div class="hero-slide" id="slide-2">
+    <img src="images/shibuya-crossing.jpg" alt="Shibuya Crossing" loading="lazy" />
+    <div class="hero-overlay"></div>
+  </div>
+  <div class="hero-slide" id="slide-3">
+    <img src="images/shinjuku-gyoen-sakura.jpg" alt="Shinjuku Gyoen Sakura" loading="lazy" />
+    <div class="hero-overlay"></div>
+  </div>
+  <div class="hero-slide" id="slide-4">
+    <img src="images/tokyo-tower.jpg" alt="Tokyo Tower" loading="lazy" />
+    <div class="hero-overlay"></div>
+  </div>
+  <div class="hero-content">
+    <div class="container">
+      <div class="hero-eyebrow" id="hero-eyebrow">Tokyo × Mt. Fuji · 富士山</div>
+      <h1 class="hero-title" id="hero-title">Where skyline meets sacred peak</h1>
+      <p class="hero-subtitle" id="hero-subtitle">Glimpse Fuji-san rising above Shinjuku's towers on a crisp morning.</p>
+      <div class="hero-actions">
+        <a href="attractions.html" class="btn btn-primary">Explore Tokyo</a>
+        <a href="gallery.html" class="btn btn-ghost">Browse Gallery</a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-dots" id="hero-dots">
+    <button class="hero-dot active" data-slide="0"></button>
+    <button class="hero-dot" data-slide="1"></button>
+    <button class="hero-dot" data-slide="2"></button>
+    <button class="hero-dot" data-slide="3"></button>
+    <button class="hero-dot" data-slide="4"></button>
+  </div>
+</section>
+
+<!-- WELCOME -->
+<section class="welcome">
+  <div class="container">
+    <div class="welcome-grid">
+      <div class="fade-in">
+        <div class="eyebrow">Welcome · ようこそ</div>
+        <h2 class="section-title serif">Where ancient ritual<br>meets <span>neon tomorrow</span>.</h2>
+        <p class="jp-sub jp">東京 — 伝統と未来が交差する都市。</p>
+      </div>
+      <div class="fade-in" style="padding-top: 8px;">
+        <p style="font-size:15px; line-height:1.75; color:var(--muted-fg); margin-bottom:16px;">
+          Tokyo is 23 wards of contradiction: Buddhist temples in the shadow of skyscrapers, back-alley izakaya next to Michelin kitchens, and a metro that moves more than 8 million people every day with ballet-like precision.
+        </p>
+        <p style="font-size:15px; line-height:1.75; color:var(--muted-fg); margin-bottom:24px;">
+          Whether you're hunting hanami under the sakura in Shinjuku Gyoen, lost in neon at Shibuya Crossing, or chasing the first light on Mt. Fuji from a Shinjuku sky-bar — this guide brings Japan's capital within reach.
+        </p>
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <a href="attractions.html" class="btn btn-primary">🧭 Top Attractions</a>
+          <a href="events.html" class="btn btn-outline">📅 Upcoming Events</a>
+        </div>
+      </div>
+    </div>
+    <div class="welcome-stats">
+      <div class="stat-card fade-in">
+        <div class="stat-num">285</div>
+        <div class="stat-label">Metro Stations</div>
+        <div class="stat-unit">stations</div>
+      </div>
+      <div class="stat-card fade-in">
+        <div class="stat-num">1,000+</div>
+        <div class="stat-label">Sakura Trees</div>
+        <div class="stat-unit">in Shinjuku Gyoen</div>
+      </div>
+      <div class="stat-card fade-in">
+        <div class="stat-num">263</div>
+        <div class="stat-label">Michelin Stars</div>
+        <div class="stat-unit">more than any city</div>
+      </div>
+      <div class="stat-card fade-in">
+        <div class="stat-num">1,380</div>
+        <div class="stat-label">Age of Sensō-ji</div>
+        <div class="stat-unit">years</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="categories">
+  <div class="container">
+    <div class="categories-header">
+      <div class="fade-in">
+        <div class="eyebrow blue">Explore · 探検</div>
+        <h2 class="section-title serif">Four ways to see Tokyo.</h2>
+      </div>
+      <a href="attractions.html" class="see-all fade-in">All attractions →</a>
+    </div>
+    <div class="categories-grid">
+      <a href="attractions.html#historical" class="cat-card fade-in">
+        <div class="cat-icon">🏯</div>
+        <div class="cat-jp jp">歴史</div>
+        <div class="cat-title">Historical</div>
+        <p class="cat-desc">Temples, shrines and Edo-era streets.</p>
+        <div class="cat-footer">
+          <span class="cat-count">3 sites</span>
+          <span class="cat-arrow">→</span>
+        </div>
+      </a>
+      <a href="attractions.html#museums" class="cat-card fade-in">
+        <div class="cat-icon">🎌</div>
+        <div class="cat-jp jp">文化</div>
+        <div class="cat-title">Museums & Culture</div>
+        <p class="cat-desc">Markets, observatories and nightlife rituals.</p>
+        <div class="cat-footer">
+          <span class="cat-count">4 experiences</span>
+          <span class="cat-arrow">→</span>
+        </div>
+      </a>
+      <a href="attractions.html#outdoor" class="cat-card fade-in">
+        <div class="cat-icon">🌸</div>
+        <div class="cat-jp jp">自然</div>
+        <div class="cat-title">Outdoor Spaces</div>
+        <p class="cat-desc">Sakura, Fuji vistas and urban parks.</p>
+        <div class="cat-footer">
+          <span class="cat-count">3 gardens</span>
+          <span class="cat-arrow">→</span>
+        </div>
+      </a>
+      <a href="attractions.html#highstreets" class="cat-card fade-in">
+        <div class="cat-icon">🛍️</div>
+        <div class="cat-jp jp">商店街</div>
+        <div class="cat-title">High Streets</div>
+        <p class="cat-desc">Shibuya, Ginza and Akihabara.</p>
+        <div class="cat-footer">
+          <span class="cat-count">3 districts</span>
+          <span class="cat-arrow">→</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED ATTRACTIONS -->
+<section class="featured">
+  <div class="container">
+    <div class="section-header">
+      <div class="fade-in">
+        <div class="eyebrow">Featured · おすすめ</div>
+        <h2 class="section-title serif">Six places that define Tokyo.</h2>
+      </div>
+      <a href="attractions.html" class="see-all fade-in">See all →</a>
+    </div>
+    <div class="cards-grid">
+      <a href="attractions.html#tsukiji" class="card fade-in">
+        <div class="card-img"><img src="images/tsukiji-fish-market.jpg" alt="Tsukiji Fish Market" loading="lazy" /><span class="card-badge">Chūō</span></div>
+        <div class="card-body">
+          <div class="card-title-row"><span class="card-title">Tsukiji Outer Market</span><span class="card-jp jp">築地場外市場</span></div>
+          <p class="card-desc">A foodie institution showcasing Tokyo's culinary soul — 400+ stalls of fresh seafood, tamagoyaki, sushi and knife shops.</p>
+          <div class="card-highlight">Living food museum</div>
+        </div>
+      </a>
+      <a href="attractions.html#izakaya" class="card fade-in">
+        <div class="card-img"><img src="images/tokyo-izakaya.jpg" alt="Tokyo Izakaya" loading="lazy" /><span class="card-badge">Shinjuku</span></div>
+        <div class="card-body">
+          <div class="card-title-row"><span class="card-title">Tokyo Izakaya Culture</span><span class="card-jp jp">居酒屋文化</span></div>
+          <p class="card-desc">Step into a smoky, lantern-lit izakaya and share plates of yakitori, sashimi and sake. Tokyo after dark, unfiltered.</p>
+          <div class="card-highlight">Tokyo after dark</div>
+        </div>
+      </a>
+      <a href="attractions.html#tokyo-tower" class="card fade-in">
+        <div class="card-img"><img src="images/tokyo-tower.jpg" alt="Tokyo Tower" loading="lazy" /><span class="card-badge">Minato</span></div>
+        <div class="card-body">
+          <div class="card-title-row"><span class="card-title">Tokyo Tower Observatory</span><span class="card-jp jp">東京タワー</span></div>
+          <p class="card-desc">The 333-metre red-and-white lattice tower has been Tokyo's skyline signature since 1958. Observatories reveal the metropolis.</p>
+          <div class="card-highlight">333 m skyline icon</div>
+        </div>
+      </a>
+      <a href="attractions.html#ueno-park" class="card fade-in">
+        <div class="card-img"><img src="images/ueno-park-sakura.jpg" alt="Ueno Park" loading="lazy" /><span class="card-badge">Taitō</span></div>
+        <div class="card-body">
+          <div class="card-title-row"><span class="card-title">Ueno Park Sakura</span><span class="card-jp jp">上野恩賜公園</span></div>
+          <p class="card-desc">Tokyo's most beloved cherry blossom spot — 1,000 sakura trees illuminated each evening by thousands of paper lanterns.</p>
+          <div class="card-highlight">Hanami capital</div>
+        </div>
+      </a>
+      <a href="attractions.html#ginza" class="card fade-in">
+        <div class="card-img"><img src="images/ginza-wako.jpg" alt="Ginza Wako" loading="lazy" /><span class="card-badge">Chūō</span></div>
+        <div class="card-body">
+          <div class="card-title-row"><span class="card-title">Ginza (Wako Clock Tower)</span><span class="card-jp jp">銀座・和光</span></div>
+          <p class="card-desc">Tokyo's most elegant shopping boulevard. The Wako Clock Tower has chimed on the Ginza 4-chome crossing since 1932.</p>
+          <div class="card-highlight">Luxury flagships</div>
+        </div>
+      </a>
+      <a href="attractions.html#akihabara" class="card fade-in">
+        <div class="card-img"><img src="images/akihabara-electric-town.jpg" alt="Akihabara" loading="lazy" /><span class="card-badge">Chiyoda</span></div>
+        <div class="card-body">
+          <div class="card-title-row"><span class="card-title">Akihabara Electric Town</span><span class="card-jp jp">秋葉原電気街</span></div>
+          <p class="card-desc">Anime, manga, retro arcades and cutting-edge electronics all converge in Tokyo's neon-soaked otaku mecca.</p>
+          <div class="card-highlight">Anime & tech hub</div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="container">
+    <div class="cta-inner fade-in">
+      <div class="eyebrow white" style="justify-content:center;">Plan your visit</div>
+      <h2 class="cta-title">Tokyo is waiting.</h2>
+      <p class="cta-jp jp">東京が待っています</p>
+      <p class="cta-text">Tell us when you're coming — we'll point you to the right neighbourhoods, the right seasons, and the right bowl of ramen.</p>
+      <div class="cta-actions">
+        <a href="contact.html" class="btn btn-primary">Get in touch →</a>
+        <a href="gallery.html" class="btn btn-ghost">Browse gallery</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-icon" style="width:40px;height:40px;">東</div>
+        <p>Your complete guide to Tokyo — temples, towers, sakura and the streets that define Japan's capital.</p>
+        <p style="margin-top:8px; font-family:'Noto Sans JP',sans-serif; font-size:12px; color:rgba(255,255,255,.25);">東京観光ガイド</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="attractions.html#historical">Historical Sites</a>
+        <a href="attractions.html#museums">Museums & Culture</a>
+        <a href="attractions.html#outdoor">Outdoor Spaces</a>
+        <a href="attractions.html#highstreets">High Streets</a>
+      </div>
+      <div class="footer-col">
+        <h4>Discover</h4>
+        <a href="events.html">Upcoming Events</a>
+        <a href="gallery.html">Photo Gallery</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+      <div class="footer-col">
+        <h4>Highlights</h4>
+        <a href="attractions.html#sensoji">Sensō-ji Temple</a>
+        <a href="attractions.html#shibuya">Shibuya Crossing</a>
+        <a href="attractions.html#mt-fuji">Mt. Fuji Views</a>
+        <a href="attractions.html#shinjuku-gyoen">Shinjuku Gyoen</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Visit Tokyo. A tourism guide for travellers.</p>
+      <p style="font-family:'Noto Sans JP',sans-serif;">東京へようこそ</p>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

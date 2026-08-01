@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920">
+<title>Replace silicon or support silicon?</title>
+<style>
+.title { font: 700 34px Arial, Helvetica, sans-serif; fill: #111827; }
+.subtitle { font: 500 16px Arial, Helvetica, sans-serif; fill: #374151; }
+.section { font: 700 22px Arial, Helvetica, sans-serif; fill: #111827; }
+.label { font: 700 18px Arial, Helvetica, sans-serif; fill: #111827; }
+.text { font: 400 16px Arial, Helvetica, sans-serif; fill: #111827; }
+.small { font: 400 14px Arial, Helvetica, sans-serif; fill: #374151; }
+.caption { font: 600 15px Arial, Helvetica, sans-serif; fill: #374151; }
+</style>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+<path d="M 0 0 L 10 5 L 0 10 z" fill="#1F2937"/></marker>
+</defs>
+<rect width="1600" height="920" fill="#FFFFFF"/>
+<text x="70" y="80" class="title">Replace silicon or support silicon?</text>
+<text x="70" y="115" class="subtitle">A direct visual summary of the dissertation’s main judgement.</text>
+<rect x="90" y="170" width="630" height="620" rx="30" ry="30" fill="#FEE2E2" stroke="#DC2626" stroke-width="3"/>
+<text x="405" y="220" class="section" text-anchor="middle">Full replacement of silicon</text>
+<circle cx="135" cy="272" r="6" fill="#DC2626"/>
+<text x="155" y="280" class="text" text-anchor="start">
+<tspan x="155" dy="0">Requires graphene logic</tspan>
+<tspan x="155" dy="22">transistors</tspan>
+</text>
+<circle cx="135" cy="360" r="6" fill="#DC2626"/>
+<text x="155" y="368" class="text" text-anchor="start">
+<tspan x="155" dy="0">Major problem: no natural band gap</tspan>
+</text>
+<circle cx="135" cy="422" r="6" fill="#DC2626"/>
+<text x="155" y="430" class="text" text-anchor="start">
+<tspan x="155" dy="0">Major problem: wafer-scale quality</tspan>
+<tspan x="155" dy="22">and yield</tspan>
+</text>
+<circle cx="135" cy="510" r="6" fill="#DC2626"/>
+<text x="155" y="518" class="text" text-anchor="start">
+<tspan x="155" dy="0">Major problem: CMOS integration</tspan>
+<tspan x="155" dy="22">difficulty</tspan>
+</text>
+<circle cx="135" cy="598" r="6" fill="#DC2626"/>
+<text x="155" y="606" class="text" text-anchor="start">
+<tspan x="155" dy="0">Current industrial evidence: weak</tspan>
+</text>
+<rect x="880" y="170" width="630" height="620" rx="30" ry="30" fill="#D1FAE5" stroke="#059669" stroke-width="3"/>
+<text x="1195" y="220" class="section" text-anchor="middle">Supporting silicon</text>
+<circle cx="925" cy="262" r="6" fill="#059669"/>
+<text x="945" y="270" class="text" text-anchor="start">
+<tspan x="945" dy="0">Thermal interface and heat</tspan>
+<tspan x="945" dy="22">spreading</tspan>
+</text>
+<circle cx="925" cy="340" r="6" fill="#059669"/>
+<text x="945" y="348" class="text" text-anchor="start">
+<tspan x="945" dy="0">Photonics and chip-to-chip</tspan>
+<tspan x="945" dy="22">links</tspan>
+</text>
+<circle cx="925" cy="418" r="6" fill="#059669"/>
+<text x="945" y="426" class="text" text-anchor="start">
+<tspan x="945" dy="0">RF and mixed-signal components</tspan>
+</text>
+<circle cx="925" cy="474" r="6" fill="#059669"/>
+<text x="945" y="482" class="text" text-anchor="start">
+<tspan x="945" dy="0">Sensors and hybrid systems</tspan>
+</text>
+<circle cx="925" cy="530" r="6" fill="#059669"/>
+<text x="945" y="538" class="text" text-anchor="start">
+<tspan x="945" dy="0">Pilot-line CMOS integration</tspan>
+</text>
+<circle cx="925" cy="586" r="6" fill="#059669"/>
+<text x="945" y="594" class="text" text-anchor="start">
+<tspan x="945" dy="0">Current industrial evidence:</tspan>
+<tspan x="945" dy="22">stronger</tspan>
+</text>
+<rect x="965.0" y="610" width="90" height="34" rx="17" ry="17" fill="#FFFFFF" stroke="#059669" stroke-width="1.5"/>
+<text x="1010" y="632" class="small" text-anchor="middle">IBM</text>
+<rect x="1104.0" y="610" width="182" height="34" rx="17" ry="17" fill="#FFFFFF" stroke="#059669" stroke-width="1.5"/>
+<text x="1195" y="632" class="small" text-anchor="middle">Black Semiconductor</text>
+<rect x="1313.0" y="610" width="94" height="34" rx="17" ry="17" fill="#FFFFFF" stroke="#059669" stroke-width="1.5"/>
+<text x="1360" y="632" class="small" text-anchor="middle">Paragraf</text>
+<rect x="1023.0" y="664" width="134" height="34" rx="17" ry="17" fill="#FFFFFF" stroke="#059669" stroke-width="1.5"/>
+<text x="1090" y="686" class="small" text-anchor="middle">2D Pilot Line</text>
+<rect x="1239.0" y="664" width="102" height="34" rx="17" ry="17" fill="#FFFFFF" stroke="#059669" stroke-width="1.5"/>
+<text x="1290" y="686" class="small" text-anchor="middle">Graphenea</text>
+<path d="M 800 250 L 800 700" stroke="#1F2937" stroke-width="3" fill="none" stroke-dasharray="8 8" marker-end="url(#arrow)"/>
+<rect x="620" y="820" width="360" height="48" rx="16" ry="16" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.5"/>
+<text x="800" y="850" class="caption" text-anchor="middle">Main judgement: support silicon, do not replace it.</text>
+</svg>

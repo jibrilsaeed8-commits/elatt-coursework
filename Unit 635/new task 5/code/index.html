@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study Hub (Mini)</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#">
+      <span class="logo">★</span>
+      <span class="brandText">Study Hub</span>
+    </a>
+
+    <nav class="nav">
+      <a class="navLink" href="#tasks">Today</a>
+      <a class="navLink" href="#tips">Tips</a>
+    </nav>
+
+    <div class="actions">
+      <button class="btn ghost" id="themeBtn" type="button">Toggle theme</button>
+      <button class="btn primary" id="toastBtn" type="button">Show message</button>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <div class="heroBox">
+        <p class="badge">Quick daily focus</p>
+        <h1 class="title">Plan, study, and track your progress.</h1>
+        <p class="subtitle">
+          Mini version for learning CSS3: text, blocks, selectors, and effects.
+        </p>
+
+        <div class="cta">
+          <button class="btn primary" id="openModal" type="button">Add a task</button>
+          <button class="btn ghost" data-jump="#tasks" type="button">Jump to tasks</button>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <p class="statLabel">Streak</p>
+            <p class="statValue"><span id="streak">4</span> days</p>
+          </div>
+          <div class="stat">
+            <p class="statLabel">Tasks</p>
+            <p class="statValue"><span id="count">3</span> total</p>
+          </div>
+          <div class="stat">
+            <p class="statLabel">Time</p>
+            <p class="statValue">45 min</p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="panel">
+        <h2 class="panelTitle">Today</h2>
+        <div class="panelCard purple">
+          <p class="panelHint">Focus block</p>
+          <p class="panelBig">25 min</p>
+          <p class="panelSmall">Pomodoro sprint</p>
+        </div>
+        <div class="panelCard green">
+          <p class="panelHint">Next break</p>
+          <p class="panelBig">5 min</p>
+          <p class="panelSmall">Stand up + water</p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section" id="tasks">
+      <h2 class="sectionTitle">Your tasks</h2>
+
+      <div class="cards">
+        <article class="card" tabindex="0">
+          <div class="row">
+            <h3 class="cardTitle">Math revision</h3>
+            <span class="pill green">Easy</span>
+          </div>
+          <p class="cardText">Complete 10 practice questions and check answers.</p>
+          <div class="row">
+            <button class="chip" data-add="10" type="button">+10 mins</button>
+            <button class="chip" data-done type="button">Mark done</button>
+          </div>
+        </article>
+
+        <article class="card" tabindex="0">
+          <div class="row">
+            <h3 class="cardTitle">English essay</h3>
+            <span class="pill amber">Medium</span>
+          </div>
+          <p class="cardText">Write the introduction and outline your points.</p>
+          <div class="row">
+            <button class="chip" data-add="15" type="button">+15 mins</button>
+            <button class="chip" data-done type="button">Mark done</button>
+          </div>
+        </article>
+
+        <article class="card" tabindex="0">
+          <div class="row">
+            <h3 class="cardTitle">Science notes</h3>
+            <span class="pill blue">New</span>
+          </div>
+          <p class="cardText">Summarise today’s lesson into 6 bullet points.</p>
+          <div class="row">
+            <button class="chip" data-add="20" type="button">+20 mins</button>
+            <button class="chip" data-done type="button">Mark done</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="tips">
+      <h2 class="sectionTitle">Study tips</h2>
+      <details class="tip" open>
+        <summary class="tipSum">Keep tasks small</summary>
+        <p class="tipBody">Break work into chunks you can finish in 20–30 minutes.</p>
+      </details>
+      <details class="tip">
+        <summary class="tipSum">Use a timer</summary>
+        <p class="tipBody">Short sprints help you focus and stop procrastination.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footerText">Study Hub • mini CSS3 styling page</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Saved. Keep going.</div>
+
+  <!-- Modal -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="backdrop" data-close></div>
+    <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+      <h2 class="dialogTitle" id="mTitle">Add a quick task</h2>
+      <p class="dialogHint">Mini demo: tasks are not saved.</p>
+
+      <label class="field">
+        <span class="fieldLabel">Task name</span>
+        <input class="fieldInput" id="taskName" type="text" placeholder="e.g., History flashcards" />
+      </label>
+
+      <div class="row end">
+        <button class="btn ghost" type="button" data-close>Cancel</button>
+        <button class="btn primary" type="button" id="saveBtn">Add</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

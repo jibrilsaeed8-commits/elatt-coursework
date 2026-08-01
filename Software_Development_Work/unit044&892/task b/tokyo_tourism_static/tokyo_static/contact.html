@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Visit Tokyo</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="favicon.svg" />
+</head>
+<body>
+
+<header id="site-header">
+  <div class="container">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">東</div>
+        <div class="logo-text">
+          <div class="en">Visit <span>Tokyo</span></div>
+          <div class="jp-label">東京観光ガイド</div>
+        </div>
+      </a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="attractions.html">Attractions</a>
+        <a href="events.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="contact.html" class="btn btn-primary nav-cta">📍 Plan Trip</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobile-nav">
+      <a href="index.html">Home <span class="jp-nav">ホーム</span></a>
+      <a href="attractions.html">Attractions <span class="jp-nav">観光</span></a>
+      <a href="events.html">Events <span class="jp-nav">イベント</span></a>
+      <a href="gallery.html">Gallery <span class="jp-nav">ギャラリー</span></a>
+      <a href="contact.html" class="active">Contact <span class="jp-nav">お問い合わせ</span></a>
+    </div>
+  </div>
+</header>
+
+<div class="page-hero">
+  <img src="images/tokyo-metro-train.jpg" alt="Tokyo Metro" loading="eager" />
+  <div class="page-hero-content">
+    <div class="container">
+      <div class="eyebrow white">Contact · お問い合わせ</div>
+      <h1>Get in Touch</h1>
+      <p class="jp-label jp">旅のご相談はこちら</p>
+    </div>
+  </div>
+</div>
+
+<section class="contact-section">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="fade-in">
+        <div class="eyebrow">Contact · お問い合わせ</div>
+        <h2 class="section-title serif">Plan your<br><span>Tokyo trip.</span></h2>
+        <p class="jp-sub jp" style="margin-bottom:20px;">旅のご相談はこちら</p>
+        <p>Tell us when you're visiting, what you're interested in, and we'll point you to the right neighbourhoods, seasons and experiences.</p>
+
+        <div style="margin-top:32px;">
+          <div class="contact-detail">
+            <div class="contact-detail-icon">✉️</div>
+            <div class="contact-detail-text">
+              <strong>Email</strong>
+              <span>hello@visit-tokyo.example</span>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon">🕐</div>
+            <div class="contact-detail-text">
+              <strong>Response time</strong>
+              <span>Typically within 2 business days</span>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon">🗾</div>
+            <div class="contact-detail-text">
+              <strong>Based in</strong>
+              <span>Tokyo, Japan · 東京都</span>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon">🌐</div>
+            <div class="contact-detail-text">
+              <strong>Languages</strong>
+              <span>English · 日本語</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fade-in">
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Full name" required minlength="2" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Trip planning, press, feedback…" required minlength="3" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell us about your trip — when you're visiting, what you'd like to see…" required minlength="10"></textarea>
+          </div>
+          <div style="display:flex; gap:12px; align-items:center; flex-wrap:wrap;">
+            <button type="submit" class="btn btn-primary" id="submit-btn">
+              <span id="submit-text">✉ Send message</span>
+            </button>
+            <a id="mailto-link" href="mailto:hello@visit-tokyo.example?subject=Tokyo%20trip%20enquiry" class="btn btn-outline">
+              📨 Email us directly
+            </a>
+          </div>
+          <div class="form-success" id="form-success">
+            <span style="font-size:20px;">✅</span>
+            <div>
+              <strong>Message sent!</strong><br>
+              Thanks — we'll be in touch within 2 business days. ありがとうございます!
+            </div>
+          </div>
+          <div id="form-error" style="display:none; background:#fff5f5; border:1.5px solid #feb2b2; border-radius:6px; padding:14px; font-size:14px; color:#c53030; margin-top:4px;"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-icon" style="width:40px;height:40px;">東</div>
+        <p>Your complete guide to Tokyo — temples, towers, sakura and the streets that define Japan's capital.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="attractions.html#historical">Historical Sites</a>
+        <a href="attractions.html#museums">Museums & Culture</a>
+        <a href="attractions.html#outdoor">Outdoor Spaces</a>
+        <a href="attractions.html#highstreets">High Streets</a>
+      </div>
+      <div class="footer-col">
+        <h4>Discover</h4>
+        <a href="events.html">Upcoming Events</a>
+        <a href="gallery.html">Photo Gallery</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+      <div class="footer-col">
+        <h4>Highlights</h4>
+        <a href="attractions.html#sensoji">Sensō-ji Temple</a>
+        <a href="attractions.html#shibuya">Shibuya Crossing</a>
+        <a href="attractions.html#mt-fuji">Mt. Fuji Views</a>
+        <a href="attractions.html#shinjuku-gyoen">Shinjuku Gyoen</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Visit Tokyo. A tourism guide for travellers.</p>
+      <p style="font-family:'Noto Sans JP',sans-serif;">東京へようこそ</p>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

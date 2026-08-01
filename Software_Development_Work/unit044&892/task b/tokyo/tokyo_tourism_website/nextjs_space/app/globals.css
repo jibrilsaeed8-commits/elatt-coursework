@@ -1,0 +1,158 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Tokyo Tourism Theme — white bg, charcoal text, red primary, electric blue secondary */
+    --background: 0 0% 100%;            /* #FFFFFF */
+    --foreground: 220 13% 18%;          /* charcoal #262A33 */
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 13% 18%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 13% 18%;
+
+    --primary: 354 85% 47%;             /* Japan red #DC143C-ish */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 100% 50%;          /* electric blue #007BFF */
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 220 14% 96%;               /* #F3F4F6 */
+    --muted-foreground: 220 9% 40%;     /* #5B6472 */
+
+    --accent: 210 100% 96%;             /* very light blue tint */
+    --accent-foreground: 210 100% 30%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;              /* #E5E7EB */
+    --input: 220 13% 91%;
+    --ring: 354 85% 47%;
+
+    --radius: 0.375rem;
+    --radius-sm: calc(0.375rem - 2px);
+    --radius-lg: calc(0.375rem + 4px);
+    --radius-full: 9999px;
+
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+    --spacing-2xl: 48px;
+    --spacing-3xl: 64px;
+
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.04), 0 1px 3px 0 rgb(0 0 0 / 0.06);
+    --shadow-md: 0 4px 8px -2px rgb(0 0 0 / 0.06), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+    --shadow-lg: 0 12px 24px -8px rgb(0 0 0 / 0.12), 0 6px 12px -6px rgb(0 0 0 / 0.06);
+
+    --duration-fast: 150ms;
+    --duration-normal: 250ms;
+    --duration-slow: 350ms;
+
+    --chart-1: 354 85% 47%;
+    --chart-2: 210 100% 50%;
+    --chart-3: 43 96% 58%;
+    --chart-4: 173 58% 39%;
+    --chart-5: 280 70% 55%;
+  }
+
+  .dark {
+    /* Keep same tokens — this site runs light only */
+    --background: 0 0% 100%;
+    --foreground: 220 13% 18%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 13% 18%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 13% 18%;
+    --primary: 354 85% 47%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 100% 50%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 9% 40%;
+    --accent: 210 100% 96%;
+    --accent-foreground: 210 100% 30%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 354 85% 47%;
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  * {
+    border-color: hsl(var(--border));
+  }
+
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-family: 'Helvetica Neue', Helvetica, Arial, 'Noto Sans JP', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: hsl(var(--primary) / 0.2);
+    color: hsl(var(--primary));
+  }
+
+  ::-webkit-scrollbar { width: 8px; height: 8px; }
+  ::-webkit-scrollbar-track { background-color: transparent; }
+  ::-webkit-scrollbar-thumb { background-color: hsl(var(--border)); border-radius: 9999px; }
+  ::-webkit-scrollbar-thumb:hover { background-color: hsl(var(--muted-foreground) / 0.5); }
+
+  /* Hide hydration warnings per guideline */
+  [data-hydration-error] { display: none !important; }
+}
+
+@layer utilities {
+  .font-jp {
+    font-family: 'Noto Sans JP', 'Helvetica Neue', Helvetica, sans-serif;
+  }
+  .font-sans-helvetica {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  }
+
+  .text-charcoal { color: #262A33; }
+  .bg-charcoal { background-color: #262A33; }
+
+  .scrollbar-none::-webkit-scrollbar { display: none; }
+  .scrollbar-none { -ms-overflow-style: none; scrollbar-width: none; }
+
+  /* Subtle vignette for hero */
+  .hero-vignette {
+    background: linear-gradient(180deg, rgba(0,0,0,0.15) 0%, rgba(0,0,0,0.45) 60%, rgba(0,0,0,0.7) 100%);
+  }
+
+  /* Red accent underline */
+  .accent-underline {
+    position: relative;
+    display: inline-block;
+  }
+  .accent-underline::after {
+    content: '';
+    position: absolute;
+    left: 0; right: 0; bottom: -6px;
+    height: 3px;
+    background: hsl(var(--primary));
+  }
+
+  /* Grid line overlay for grid-based layout */
+  .grid-lines {
+    background-image:
+      linear-gradient(to right, hsl(var(--border) / 0.6) 1px, transparent 1px);
+    background-size: 25% 100%;
+  }
+}

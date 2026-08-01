@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>7.3 Student Registration</title>
+  <style>
+    body { font-family: Arial, sans-serif; background-color: lightblue; padding: 30px; }
+    h1 { color: #333; }
+    input { padding: 8px; margin: 6px 0; display: block; width: 250px; }
+    button { background-color: blue; color: white; padding: 10px 20px; border: none; cursor: pointer; margin-top: 10px; }
+    button:hover { background-color: darkblue; }
+    #output { margin-top: 15px; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Student Registration</h1>
+  <form onsubmit="return false;">
+    <label>Name:</label>
+    <input type="text" id="nameField">
+    <label>Course:</label>
+    <input type="text" id="courseField">
+    <button onclick="registerStudent()">Submit</button>
+  </form>
+  <p id="output"></p>
+
+  <script>
+    function registerStudent() {
+      var name = document.getElementById("nameField").value;
+      var course = document.getElementById("courseField").value;
+      if (name && course) {
+        document.getElementById("output").textContent = "Registered: " + name + " - " + course;
+      } else {
+        document.getElementById("output").textContent = "Please fill in all fields.";
+      }
+    }
+  </script>
+</body>
+</html>

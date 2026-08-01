@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>LO4 Web Service Demo</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      background: #1a1a2e;
+      color: #eee;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .card {
+      background: #16213e;
+      border-radius: 12px;
+      padding: 32px;
+      max-width: 420px;
+      width: 90%;
+      text-align: center;
+      box-shadow: 0 4px 20px rgba(0,0,0,.4);
+    }
+    h2 { margin-bottom: 18px; }
+    #fetchBtn {
+      padding: 12px 28px;
+      font-size: 15px;
+      border: none;
+      border-radius: 6px;
+      background: #0f3460;
+      color: #fff;
+      cursor: pointer;
+    }
+    #fetchBtn:hover { background: #533483; }
+    #result {
+      margin-top: 20px;
+      font-size: 16px;
+      min-height: 24px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <h2>Web Service Demo</h2>
+  <button id="fetchBtn" onclick="fetchTodo()">Fetch Data</button>
+  <p id="result"></p>
+</div>
+
+<script>
+async function fetchTodo() {
+  var output = document.getElementById("result");
+  output.textContent = "Loading...";
+  try {
+    var response = await fetch("https://jsonplaceholder.typicode.com/todos/1");
+    var json = await response.json();
+    output.textContent = "Title: " + json.title;
+  } catch (err) {
+    output.textContent = "Error: " + err.message;
+  }
+}
+</script>
+
+</body>
+</html>

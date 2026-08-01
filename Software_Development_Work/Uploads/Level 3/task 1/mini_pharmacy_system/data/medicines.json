@@ -1,0 +1,34 @@
+[
+    {
+        "medicine_id": "MED001",
+        "name": "Paracetamol",
+        "category": "Pain Relief",
+        "price": 2.99,
+        "quantity": 50,
+        "expiry_date": "2027-11-30"
+    },
+    {
+        "medicine_id": "MED002",
+        "name": "Amoxicillin",
+        "category": "Antibiotic",
+        "price": 7.5,
+        "quantity": 12,
+        "expiry_date": "2026-09-15"
+    },
+    {
+        "medicine_id": "MED003",
+        "name": "Cetirizine",
+        "category": "Allergy",
+        "price": 4.25,
+        "quantity": 8,
+        "expiry_date": "2026-12-01"
+    },
+    {
+        "medicine_id": "MED004",
+        "name": "Ibuprofen",
+        "category": "Pain Relief",
+        "price": 3.49,
+        "quantity": 25,
+        "expiry_date": "2027-04-20"
+    }
+]

@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*$py.class
+.venv/
+venv/
+
+# Node
+node_modules/
+.next/
+dist/
+
+# Secrets — never commit keys or credentials
+.env
+.env.local
+.env.*
+!.env.example
+CreatorOS_Lite_Gemini_Ready/settings.json
+
+# OS / editor junk
+Thumbs.db
+desktop.ini
+.DS_Store
+*.lnk
